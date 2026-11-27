@@ -29,3 +29,7 @@ Kubernetes typically reports this termination as OOMKilled. The container may th
 Unlike memory limits, exceeding a CPU limit generally results in CPU throttling rather than container termination.
 
 In this project, CPU and memory requests and limits are configured to support resource management and prevent uncontrolled resource consumption.
+
+## AI Assistant Usage
+
+I used an AI assistant to help prepare Kubernetes manifests, understand Kubernetes commands, troubleshoot the setup, and organize my written explanations. I ran the commands myself and verified the application behavior using Docker Desktop, VS Code, and Killercoda.
